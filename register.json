@@ -2776,7 +2776,7 @@
                 "type": "Registrerad ägare",
                 "id": 504932,
                 "name": "Laisviken Förvaltning AB",
-                "address": "Box 2075 912 98 KLIMPFJÄLL Sweden",
+                "address": "Sweden",
                 "since": "2014-04-16"
             },
             {
@@ -12106,7 +12106,7 @@
         "Tillverkningsnummer": "18-6520-1409",
         "Tillverkningsår": "1958",
         "Max startvikt (kg)": "795,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-30",
         "Registreringsdatum": "1963-04-30",
         "owners": [
             {
@@ -22558,7 +22558,7 @@
         "Tillverkningsnummer": "7489",
         "Tillverkningsår": "2017",
         "Max startvikt (kg)": "77000,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-30",
         "Registreringsdatum": "2017-03-03",
         "owners": [
             {
@@ -31533,7 +31533,7 @@
         "Tillverkningsnummer": "73",
         "Tillverkningsår": "1962",
         "Max startvikt (kg)": "770,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-04-23",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-04",
         "Registreringsdatum": "1964-09-21",
         "owners": [
             {
@@ -31872,7 +31872,7 @@
         "Tillverkningsnummer": "F172-0030",
         "Tillverkningsår": "1964",
         "Max startvikt (kg)": "1045,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-12",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-12",
         "Registreringsdatum": "1964-02-18",
         "owners": [
             {
@@ -35103,7 +35103,7 @@
         "Tillverkningsnummer": "15060105-1164",
         "Tillverkningsår": "1963",
         "Max startvikt (kg)": "725,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-10-31",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-01",
         "Registreringsdatum": "1966-04-07",
         "owners": [
             {
@@ -41104,7 +41104,7 @@
         "Tillverkningsnummer": "F150-0412",
         "Tillverkningsår": "1968",
         "Max startvikt (kg)": "725,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-20",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-20",
         "Registreringsdatum": "1969-02-24",
         "owners": [
             {
@@ -55039,7 +55039,7 @@
                 "type": "Registrerad ägare",
                 "id": 597335,
                 "name": "South Sweden Flight Academy AB",
-                "address": "Stora Nygatan 23 211 37 MALMÖ Sweden",
+                "address": "Sweden",
                 "since": "2018-01-11"
             },
             {
@@ -56224,7 +56224,7 @@
                 "type": "Registrerad ägare",
                 "id": 597335,
                 "name": "South Sweden Flight Academy AB",
-                "address": "Stora Nygatan 23 211 37 MALMÖ Sweden",
+                "address": "Sweden",
                 "since": "2024-12-16"
             },
             {
@@ -56467,7 +56467,7 @@
         "Tillverkningsnummer": "18502603",
         "Tillverkningsår": "1974",
         "Max startvikt (kg)": "1520,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-09-20",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-09",
         "Registreringsdatum": "1976-05-17",
         "owners": [
             {
@@ -59218,7 +59218,7 @@
         "Tillverkningsnummer": "28-7816195",
         "Tillverkningsår": "1977",
         "Max startvikt (kg)": "1055,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-10-27",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-04",
         "Registreringsdatum": "1978-09-29",
         "owners": [
             {
@@ -61163,10 +61163,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 749053,
-                "name": "Coptering S.L.",
-                "address": "C/Numancia 185, 3°2a ES-08034 Barcelona Spain",
-                "since": "2026-06-26"
+                "id": 500012,
+                "name": "HeliAir Sweden AB",
+                "address": "Lycksta Gård 1 725 94 VÄSTERÅS Sweden",
+                "since": "2026-02-25"
             },
             {
                 "type": "Registrerad innehavare",
@@ -61295,10 +61295,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 504929,
-                "name": "Scandinavian Osterberg Helicopter Center AB",
-                "address": "Hässlögatan 6 721 31 VÄSTERÅS Sweden",
-                "since": "2026-10-06"
+                "id": 755621,
+                "name": "Jonas Persson & Son Aktiebolag",
+                "address": "Industrivägen 9 846 73 Funäsdalen Sweden",
+                "since": "2026-11-19"
             },
             {
                 "type": "Registrerad innehavare",
@@ -62106,22 +62106,19 @@
     },
     {
         "code": "SE-HET",
-        "Avregistrerad": "1998-03-17",
-        "Orsak": "Exported",
-        "Land": "United Kingdom",
-        "Luftfartygstyp": "AEROSPATIALE-SA315B",
-        "Tillverkningsnummer": "2348",
-        "Tillverkningsår": "1973",
-        "Max startvikt (kg)": "1950,0",
+        "Luftfartygstyp": "ROBINSON-R44II",
+        "Tillverkningsnummer": "11078",
+        "Tillverkningsår": "2006",
+        "Max startvikt (kg)": "1134,0",
         "Luftvärdighetshandling giltig t.o.m.": null,
-        "Registreringsdatum": "1973-12-20",
+        "Registreringsdatum": "2026-11-17",
         "owners": [
             {
-                "type": "Senast registrerad ägare",
-                "id": 503828,
-                "name": "AB Peractio",
-                "address": "Västanå 104 896 91 HUSUM Sweden",
-                "since": "1973-12-20"
+                "type": "Registrerad ägare",
+                "id": 533726,
+                "name": "AB Skogsflyg Cassel Aero",
+                "address": "Berge 102 872 98 NORASTRÖM Sweden",
+                "since": "2026-11-20"
             },
             {
                 "type": "Registrerad innehavare",
@@ -65722,7 +65719,7 @@
                 "type": "Registrerad ägare",
                 "id": 504932,
                 "name": "Laisviken Förvaltning AB",
-                "address": "Box 2075 912 98 KLIMPFJÄLL Sweden",
+                "address": "Sweden",
                 "since": "2011-04-13"
             },
             {
@@ -70490,7 +70487,7 @@
         "Tillverkningsnummer": "51407",
         "Tillverkningsår": "1990",
         "Max startvikt (kg)": "1882,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-31",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-31",
         "Registreringsdatum": "1990-12-19",
         "owners": [
             {
@@ -71493,6 +71490,9 @@
     },
     {
         "code": "SE-HZD",
+        "Avregistrerad": "2026-11-06",
+        "Orsak": "Exported",
+        "Land": "Uganda",
         "Luftfartygstyp": "AIRBUS HELICOPTERS-AS350B3",
         "Tillverkningsnummer": "9795",
         "Tillverkningsår": "2025",
@@ -71501,14 +71501,14 @@
         "Registreringsdatum": "2025-12-23",
         "owners": [
             {
-                "type": "Registrerad ägare",
+                "type": "Senast registrerad ägare",
                 "id": 503542,
                 "name": "Executive Helicopter Maintenance Limited",
                 "address": "Barratoor, Kylebrack IE-H62 HF80 Loughrea Co. Galway Ireland",
                 "since": "2025-12-23"
             },
             {
-                "type": "Registrerad innehavare",
+                "type": "Senast registrerad innehavare",
                 "id": null,
                 "name": "ANONYMOUS",
                 "address": null,
@@ -71745,6 +71745,31 @@
         ]
     },
     {
+        "code": "SE-HZR",
+        "Luftfartygstyp": "AIRBUS HELICOPTERS-AS350B3",
+        "Tillverkningsnummer": "10010",
+        "Tillverkningsår": "2026",
+        "Max startvikt (kg)": "2250,0",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-04",
+        "Registreringsdatum": "2026-11-03",
+        "owners": [
+            {
+                "type": "Registrerad ägare",
+                "id": 500469,
+                "name": "Storm Heliworks AB",
+                "address": "Lägervägen 2 832 56 Frösön Sweden",
+                "since": "2026-11-03"
+            },
+            {
+                "type": "Registrerad innehavare",
+                "id": null,
+                "name": "ANONYMOUS",
+                "address": null,
+                "since": null
+            }
+        ]
+    },
+    {
         "code": "SE-HZT",
         "Luftfartygstyp": "MBB-BK117 D-3",
         "Tillverkningsnummer": "20171",
@@ -71759,6 +71784,31 @@
                 "name": "Storm Heliworks AB",
                 "address": "Lägervägen 2 832 56 Frösön Sweden",
                 "since": "2026-05-19"
+            },
+            {
+                "type": "Registrerad innehavare",
+                "id": null,
+                "name": "ANONYMOUS",
+                "address": null,
+                "since": null
+            }
+        ]
+    },
+    {
+        "code": "SE-HZU",
+        "Luftfartygstyp": "AGUSTA-A109E",
+        "Tillverkningsnummer": "11625",
+        "Tillverkningsår": "2004",
+        "Max startvikt (kg)": "2850,0",
+        "Luftvärdighetshandling giltig t.o.m.": null,
+        "Registreringsdatum": "2026-11-16",
+        "owners": [
+            {
+                "type": "Registrerad ägare",
+                "id": 504916,
+                "name": "Ex-Change Parts i Borlänge AB",
+                "address": "Sveavägen 166, plan 3 113 46 Stockholm Sweden",
+                "since": "2026-11-16"
             },
             {
                 "type": "Registrerad innehavare",
@@ -75637,8 +75687,8 @@
                 "type": "Registrerad ägare",
                 "id": 597335,
                 "name": "South Sweden Flight Academy AB",
-                "address": "Stora Nygatan 23 211 37 MALMÖ Sweden",
-                "since": "2026-08-24"
+                "address": "Sweden",
+                "since": "2026-11-18"
             },
             {
                 "type": "Registrerad innehavare",
@@ -75738,7 +75788,7 @@
         "Tillverkningsnummer": "R18201867",
         "Tillverkningsår": "1982",
         "Max startvikt (kg)": "1406,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-07",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-15",
         "Registreringsdatum": "1984-06-15",
         "owners": [
             {
@@ -90979,7 +91029,7 @@
         "Tillverkningsnummer": "1359",
         "Tillverkningsår": "2004",
         "Max startvikt (kg)": "1089,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-22",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-22",
         "Registreringsdatum": "2004-02-24",
         "owners": [
             {
@@ -91233,10 +91283,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 732651,
-                "name": "Helipistas S.L",
-                "address": "Heliport Teresa Vila s/n ES-08231 Ullastrell (Barcelona) Spain",
-                "since": "2026-06-24"
+                "id": 500012,
+                "name": "HeliAir Sweden AB",
+                "address": "Lycksta Gård 1 725 94 VÄSTERÅS Sweden",
+                "since": "2026-11-02"
             },
             {
                 "type": "Registrerad innehavare",
@@ -93328,10 +93378,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 720104,
-                "name": "Jonair Leasing AB",
-                "address": "Västra Esplanaden 2 903 26 Umeå Sweden",
-                "since": "2026-10-29"
+                "id": 500076,
+                "name": "Kallax Flyg AB",
+                "address": "Vargbackenvägen 1 942 94 Sikfors Sweden",
+                "since": "2008-04-15"
             },
             {
                 "type": "Registrerad innehavare",
@@ -93484,10 +93534,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": null,
-                "name": "ANONYMOUS",
-                "address": null,
-                "since": null
+                "id": 609901,
+                "name": "FJELLHELI AB",
+                "address": "Mittådalen 239 846 74 FUNÄSDALEN Sweden",
+                "since": "2026-11-03"
             },
             {
                 "type": "Registrerad innehavare",
@@ -93676,10 +93726,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 534816,
-                "name": "ÅSI AB",
-                "address": "Box 411 111 73 STOCKHOLM Sweden",
-                "since": "2019-07-03"
+                "id": 714419,
+                "name": "Linth Air Service AG",
+                "address": "Flugplatzareal 6 CH-8753 Mollis Switzerland",
+                "since": "2024-02-19"
             },
             {
                 "type": "Registrerad innehavare",
@@ -93696,7 +93746,7 @@
         "Tillverkningsnummer": "947",
         "Tillverkningsår": "1973",
         "Max startvikt (kg)": "1451,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-10",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-10",
         "Registreringsdatum": "2012-06-25",
         "owners": [
             {
@@ -93799,7 +93849,7 @@
         "Tillverkningsnummer": "2275",
         "Tillverkningsår": "1977",
         "Max startvikt (kg)": "1451,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-08",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-08",
         "Registreringsdatum": "2012-01-27",
         "owners": [
             {
@@ -93824,7 +93874,7 @@
         "Tillverkningsnummer": "57234",
         "Tillverkningsår": "2014",
         "Max startvikt (kg)": "0,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-30",
         "Registreringsdatum": "2015-11-25",
         "owners": [
             {
@@ -93849,7 +93899,7 @@
         "Tillverkningsnummer": "57232",
         "Tillverkningsår": "2014",
         "Max startvikt (kg)": "0,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-30",
         "Registreringsdatum": "2015-11-03",
         "owners": [
             {
@@ -94268,7 +94318,7 @@
         "Tillverkningsnummer": "31524",
         "Tillverkningsår": "2013",
         "Max startvikt (kg)": "6800,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-13",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-13",
         "Registreringsdatum": "2013-12-10",
         "owners": [
             {
@@ -95858,7 +95908,7 @@
         "Tillverkningsnummer": "1406",
         "Tillverkningsår": "2005",
         "Max startvikt (kg)": "1715,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-14",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-14",
         "Registreringsdatum": "2021-06-22",
         "owners": [
             {
@@ -97223,7 +97273,7 @@
         "Tillverkningsnummer": "20060",
         "Tillverkningsår": "2015",
         "Max startvikt (kg)": "3800,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-14",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-14",
         "Registreringsdatum": "2015-12-18",
         "owners": [
             {
@@ -100213,22 +100263,19 @@
     },
     {
         "code": "SE-KDK",
-        "Avregistrerad": "2022-03-09",
-        "Orsak": "Exported",
-        "Land": "Norway",
         "Luftfartygstyp": "BEECH-B200",
         "Tillverkningsnummer": "BB-909",
         "Tillverkningsår": "1981",
         "Max startvikt (kg)": "5670,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2022-08-26",
-        "Registreringsdatum": "1987-12-14",
+        "Luftvärdighetshandling giltig t.o.m.": null,
+        "Registreringsdatum": "2026-11-24",
         "owners": [
             {
-                "type": "Senast registrerad ägare",
+                "type": "Registrerad ägare",
                 "id": 500111,
                 "name": "Bromma Air Maintenance AB",
                 "address": "Hangar 4, Bromma Airport 168 67 Bromma Sweden",
-                "since": "2013-11-22"
+                "since": "2026-11-24"
             },
             {
                 "type": "Registrerad innehavare",
@@ -103618,7 +103665,7 @@
                 "type": "Senast registrerad ägare",
                 "id": 597335,
                 "name": "South Sweden Flight Academy AB",
-                "address": "Stora Nygatan 23 211 37 MALMÖ Sweden",
+                "address": "Sweden",
                 "since": "2021-06-18"
             },
             {
@@ -104209,7 +104256,7 @@
         "Tillverkningsnummer": "MC-275",
         "Tillverkningsår": "1974",
         "Max startvikt (kg)": "1247,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-10-12",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-10-12",
         "Registreringsdatum": "2000-07-05",
         "owners": [
             {
@@ -109405,7 +109452,7 @@
         "Tillverkningsnummer": "BB-829",
         "Tillverkningsår": "1981",
         "Max startvikt (kg)": "5670,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-07",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-07",
         "Registreringsdatum": "2018-10-10",
         "owners": [
             {
@@ -112612,6 +112659,8 @@
     },
     {
         "code": "SE-LCD",
+        "Avregistrerad": "2026-11-03",
+        "Orsak": "Owners request",
         "Luftfartygstyp": "SAAB-91C",
         "Tillverkningsnummer": "91401",
         "Tillverkningsår": "1960",
@@ -112620,7 +112669,7 @@
         "Registreringsdatum": "1995-06-08",
         "owners": [
             {
-                "type": "Registrerad ägare",
+                "type": "Senast registrerad ägare",
                 "id": 532783,
                 "name": "Svensk Flyghistorisk Förening/Jämtland Härjedalen",
                 "address": "Sweden",
@@ -114582,7 +114631,7 @@
         "Tillverkningsnummer": "20216",
         "Tillverkningsår": "1991",
         "Max startvikt (kg)": "20820,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-03",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-03",
         "Registreringsdatum": "2014-04-01",
         "owners": [
             {
@@ -117929,7 +117978,7 @@
         "Tillverkningsnummer": "1292",
         "Tillverkningsår": "2005",
         "Max startvikt (kg)": "1542,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-10-11",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-10-11",
         "Registreringsdatum": "2008-12-03",
         "owners": [
             {
@@ -119851,7 +119900,7 @@
         "Tillverkningsnummer": "BB-1293",
         "Tillverkningsår": "1989",
         "Max startvikt (kg)": "5670,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-11",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-13",
         "Registreringsdatum": "2025-09-18",
         "owners": [
             {
@@ -121936,7 +121985,7 @@
         "Tillverkningsnummer": "LJ-1782",
         "Tillverkningsår": "2006",
         "Max startvikt (kg)": "4581,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-18",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-18",
         "Registreringsdatum": "2024-04-30",
         "owners": [
             {
@@ -122104,7 +122153,7 @@
                 "type": "Senast registrerad ägare",
                 "id": 597335,
                 "name": "South Sweden Flight Academy AB",
-                "address": "Stora Nygatan 23 211 37 MALMÖ Sweden",
+                "address": "Sweden",
                 "since": "2018-06-01"
             },
             {
@@ -123296,7 +123345,7 @@
         "Tillverkningsnummer": "D4.104",
         "Tillverkningsår": "2004",
         "Max startvikt (kg)": "1150,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-10-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-09",
         "Registreringsdatum": "2004-07-16",
         "owners": [
             {
@@ -124437,7 +124486,7 @@
         "Tillverkningsnummer": "638",
         "Tillverkningsår": "2007",
         "Max startvikt (kg)": "19505,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-31",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-31",
         "Registreringsdatum": "2008-10-09",
         "owners": [
             {
@@ -125269,7 +125318,7 @@
         "Tillverkningsnummer": "172S10160",
         "Tillverkningsår": "2006",
         "Max startvikt (kg)": "1157,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-01",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-01",
         "Registreringsdatum": "2010-04-27",
         "owners": [
             {
@@ -127655,7 +127704,7 @@
         "Tillverkningsnummer": "20264",
         "Tillverkningsår": "1992",
         "Max startvikt (kg)": "20820,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-30",
         "Registreringsdatum": "2018-10-24",
         "owners": [
             {
@@ -129477,7 +129526,7 @@
         "Tillverkningsnummer": "40.N037",
         "Tillverkningsår": "2011",
         "Max startvikt (kg)": "1280,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-11",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-11",
         "Registreringsdatum": "2015-02-06",
         "owners": [
             {
@@ -129840,7 +129889,7 @@
         "Tillverkningsnummer": "1448",
         "Tillverkningsår": "2016",
         "Max startvikt (kg)": "1633,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-08",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-08",
         "Registreringsdatum": "2016-11-03",
         "owners": [
             {
@@ -130314,7 +130363,7 @@
         "Tillverkningsnummer": "1276",
         "Tillverkningsår": "2015",
         "Max startvikt (kg)": "22800,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-05",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-05",
         "Registreringsdatum": "2015-11-06",
         "owners": [
             {
@@ -130464,7 +130513,7 @@
         "Tillverkningsnummer": "1354",
         "Tillverkningsår": "2016",
         "Max startvikt (kg)": "22800,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-15",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-15",
         "Registreringsdatum": "2016-11-16",
         "owners": [
             {
@@ -130514,7 +130563,7 @@
         "Tillverkningsnummer": "1379",
         "Tillverkningsår": "2016",
         "Max startvikt (kg)": "22800,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-19",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-19",
         "Registreringsdatum": "2016-12-20",
         "owners": [
             {
@@ -130564,7 +130613,7 @@
         "Tillverkningsnummer": "1341",
         "Tillverkningsår": "2017",
         "Max startvikt (kg)": "22800,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-30",
         "Registreringsdatum": "2017-12-01",
         "owners": [
             {
@@ -130954,7 +131003,7 @@
         "Tillverkningsnummer": "U20605022",
         "Tillverkningsår": "1979",
         "Max startvikt (kg)": "1723,6",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-03",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-03",
         "Registreringsdatum": "2019-07-19",
         "owners": [
             {
@@ -131068,8 +131117,8 @@
                 "type": "Registrerad ägare",
                 "id": 597335,
                 "name": "South Sweden Flight Academy AB",
-                "address": "Stora Nygatan 23 211 37 MALMÖ Sweden",
-                "since": "2018-02-13"
+                "address": "Sweden",
+                "since": "2026-11-19"
             },
             {
                 "type": "Registrerad innehavare",
@@ -131245,7 +131294,7 @@
         "Tillverkningsnummer": "FL-300",
         "Tillverkningsår": "2000",
         "Max startvikt (kg)": "6804,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-17",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-17",
         "Registreringsdatum": "2020-10-27",
         "owners": [
             {
@@ -132978,8 +133027,8 @@
             {
                 "type": "Registrerad ägare",
                 "id": 527562,
-                "name": "JESAIR AB",
-                "address": "Sweden",
+                "name": "AMPAIR Aviation AB",
+                "address": "Solskensgatan 6 785 60 DJURÅS Sweden",
                 "since": "2022-12-14"
             },
             {
@@ -133155,10 +133204,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 538768,
-                "name": "Blackwing Sweden AB",
-                "address": "Norra Viarpsvägen 169 261 92 HÄRSLÖV Sweden",
-                "since": "2026-10-13"
+                "id": 735373,
+                "name": "TEBEO SRL",
+                "address": "Place de Sars-la-Bruyère 6 BE-7080 FRAMERIES Belgium",
+                "since": "2026-11-27"
             },
             {
                 "type": "Registrerad innehavare",
@@ -133434,6 +133483,31 @@
                 "name": "Norwegian Air Sweden AOC AB",
                 "address": "Tornvägen 17A, 1tr 190 60 Stockholm-Arlanda Sweden",
                 "since": "2026-10-29"
+            },
+            {
+                "type": "Registrerad innehavare",
+                "id": null,
+                "name": "ANONYMOUS",
+                "address": null,
+                "since": null
+            }
+        ]
+    },
+    {
+        "code": "SE-NAJ",
+        "Luftfartygstyp": "BOEING-737-8",
+        "Tillverkningsnummer": "42858",
+        "Tillverkningsår": "2026",
+        "Max startvikt (kg)": "78925,0",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-17",
+        "Registreringsdatum": "2026-11-18",
+        "owners": [
+            {
+                "type": "Registrerad ägare",
+                "id": 642429,
+                "name": "Norwegian Air Sweden AOC AB",
+                "address": "Tornvägen 17A, 1tr 190 60 Stockholm-Arlanda Sweden",
+                "since": "2026-11-18"
             },
             {
                 "type": "Registrerad innehavare",
@@ -137366,7 +137440,7 @@
         "Tillverkningsnummer": "500-0319",
         "Tillverkningsår": "1976",
         "Max startvikt (kg)": "5376,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2027-01-20",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-26",
         "Registreringsdatum": "2025-01-03",
         "owners": [
             {
@@ -139726,7 +139800,7 @@
         "Tillverkningsnummer": "7676",
         "Tillverkningsår": "2017",
         "Max startvikt (kg)": "77000,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-30",
         "Registreringsdatum": "2017-06-13",
         "owners": [
             {
@@ -140377,7 +140451,7 @@
         "Tillverkningsnummer": "41152",
         "Tillverkningsår": "2016",
         "Max startvikt (kg)": "78999,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-25",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-25",
         "Registreringsdatum": "2019-12-09",
         "owners": [
             {
@@ -140402,7 +140476,7 @@
         "Tillverkningsnummer": "42074",
         "Tillverkningsår": "2016",
         "Max startvikt (kg)": "78999,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-02",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-02",
         "Registreringsdatum": "2019-12-10",
         "owners": [
             {
@@ -140502,7 +140576,7 @@
         "Tillverkningsnummer": "42072",
         "Tillverkningsår": "2016",
         "Max startvikt (kg)": "78999,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-11",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-11",
         "Registreringsdatum": "2019-12-13",
         "owners": [
             {
@@ -141539,7 +141613,7 @@
         "Tillverkningsnummer": "0764",
         "Tillverkningsår": "2025",
         "Max startvikt (kg)": "268000,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-17",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-17",
         "Registreringsdatum": "2025-12-18",
         "owners": [
             {
@@ -142714,7 +142788,7 @@
         "Tillverkningsnummer": "10265",
         "Tillverkningsår": "2020",
         "Max startvikt (kg)": "77000,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2027-01-23",
+        "Luftvärdighetshandling giltig t.o.m.": "2028-01-23",
         "Registreringsdatum": "2021-04-14",
         "owners": [
             {
@@ -142739,7 +142813,7 @@
         "Tillverkningsnummer": "12028",
         "Tillverkningsår": "2024",
         "Max startvikt (kg)": "77000,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2027-03-25",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-16",
         "Registreringsdatum": "2024-03-26",
         "owners": [
             {
@@ -143446,6 +143520,9 @@
     },
     {
         "code": "SE-RZA",
+        "Avregistrerad": "2026-11-10",
+        "Orsak": "Exported",
+        "Land": "Ireland",
         "Luftfartygstyp": "AIRBUS-A320-251N",
         "Tillverkningsnummer": "12665",
         "Tillverkningsår": "2025",
@@ -143454,14 +143531,14 @@
         "Registreringsdatum": "2025-06-27",
         "owners": [
             {
-                "type": "Registrerad ägare",
+                "type": "Senast registrerad ägare",
                 "id": 503770,
                 "name": "SAS Sverige AB",
                 "address": "Sweden",
                 "since": "2025-06-27"
             },
             {
-                "type": "Registrerad innehavare",
+                "type": "Senast registrerad innehavare",
                 "id": null,
                 "name": "ANONYMOUS",
                 "address": null,
@@ -143816,6 +143893,9 @@
     },
     {
         "code": "SE-SKI",
+        "Avregistrerad": "2026-11-04",
+        "Orsak": "Exported",
+        "Land": "Netherlands",
         "Luftfartygstyp": "SCHEMPP-HIRTH-DISCUS-2T",
         "Tillverkningsnummer": "2",
         "Tillverkningsår": "2000",
@@ -143824,7 +143904,7 @@
         "Registreringsdatum": "2016-01-07",
         "owners": [
             {
-                "type": "Registrerad ägare",
+                "type": "Senast registrerad ägare",
                 "id": null,
                 "name": "ANONYMOUS",
                 "address": null,
@@ -155678,7 +155758,7 @@
         "Tillverkningsnummer": "3505",
         "Tillverkningsår": "1982",
         "Max startvikt (kg)": "770,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-01",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-01",
         "Registreringsdatum": "1983-06-29",
         "owners": [
             {
@@ -155967,6 +156047,9 @@
     },
     {
         "code": "SE-TVC",
+        "Avregistrerad": "2026-11-06",
+        "Orsak": "Exported",
+        "Land": "Poland",
         "Luftfartygstyp": "SCHEMPP-HIRTH-MINI-NIMBUS C",
         "Tillverkningsnummer": "124",
         "Tillverkningsår": "1979",
@@ -155975,7 +156058,7 @@
         "Registreringsdatum": "1979-05-15",
         "owners": [
             {
-                "type": "Registrerad ägare",
+                "type": "Senast registrerad ägare",
                 "id": null,
                 "name": "ANONYMOUS",
                 "address": null,
@@ -157266,7 +157349,7 @@
         "Tillverkningsnummer": "E-103-G73",
         "Tillverkningsår": "1982",
         "Max startvikt (kg)": "420,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2027-04-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-06",
         "Registreringsdatum": "1982-06-28",
         "owners": [
             {
@@ -159344,7 +159427,7 @@
         "Tillverkningsnummer": "1133",
         "Tillverkningsår": "1989",
         "Max startvikt (kg)": "850,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-01",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-01",
         "Registreringsdatum": "1989-10-16",
         "owners": [
             {
@@ -162382,6 +162465,9 @@
     },
     {
         "code": "SE-UHE",
+        "Avregistrerad": "2026-11-05",
+        "Orsak": "Exported",
+        "Land": "Germany",
         "Luftfartygstyp": "ROLLADEN-SCHNEIDER-LS7",
         "Tillverkningsnummer": "7017",
         "Tillverkningsår": "1989",
@@ -162390,7 +162476,7 @@
         "Registreringsdatum": "1989-07-26",
         "owners": [
             {
-                "type": "Registrerad ägare",
+                "type": "Senast registrerad ägare",
                 "id": 502547,
                 "name": "Norra Upplands Flygklubb",
                 "address": "Sweden",
@@ -162850,7 +162936,7 @@
         "Tillverkningsnummer": "4780",
         "Tillverkningsår": "1990",
         "Max startvikt (kg)": "525,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2027-01-02",
+        "Luftvärdighetshandling giltig t.o.m.": "2028-01-02",
         "Registreringsdatum": "1990-06-21",
         "owners": [
             {
@@ -163608,7 +163694,7 @@
         "Tillverkningsnummer": "3.MD177",
         "Tillverkningsår": "2024",
         "Max startvikt (kg)": "600,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2027-05-03",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-01",
         "Registreringsdatum": "2025-04-16",
         "owners": [
             {
@@ -168523,10 +168609,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 668430,
-                "name": "NATTEKI AB",
-                "address": "Kungsvägen 47 593 70 ANKARSRUM Sweden",
-                "since": "2021-10-22"
+                "id": 502488,
+                "name": "Gotlands Flygklubb",
+                "address": "Hangarvägen 6 621 41 Visby Sweden",
+                "since": "2026-11-05"
             },
             {
                 "type": "Registrerad innehavare",
@@ -168831,7 +168917,7 @@
         "Tillverkningsnummer": "8",
         "Tillverkningsår": "2001",
         "Max startvikt (kg)": "521,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-08",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-10-29",
         "Registreringsdatum": "2002-07-01",
         "owners": [
             {
@@ -169019,7 +169105,7 @@
         "Tillverkningsnummer": "26063",
         "Tillverkningsår": "1995",
         "Max startvikt (kg)": "525,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-08",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-10-29",
         "Registreringsdatum": "2006-04-11",
         "owners": [
             {
@@ -171331,7 +171417,7 @@
         "Tillverkningsnummer": "6328",
         "Tillverkningsår": "1984",
         "Max startvikt (kg)": "850,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-12",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-28",
         "Registreringsdatum": "2020-02-04",
         "owners": [
             {
@@ -172419,6 +172505,9 @@
     },
     {
         "code": "SE-V47",
+        "Avregistrerad": "2026-11-23",
+        "Orsak": "Exported",
+        "Land": "Germany",
         "Luftfartygstyp": "BLACKWING-BW-650",
         "Tillverkningsnummer": "047",
         "Tillverkningsår": "2026",
@@ -172427,7 +172516,7 @@
         "Registreringsdatum": "2026-08-07",
         "owners": [
             {
-                "type": "Registrerad ägare",
+                "type": "Senast registrerad ägare",
                 "id": 538768,
                 "name": "Blackwing Sweden AB",
                 "address": "Norra Viarpsvägen 169 261 92 HÄRSLÖV Sweden",
@@ -178389,7 +178478,7 @@
         "Luftfartygstyp": "EV-97 EUROSTAR",
         "Tillverkningsnummer": "2006-2725-1300",
         "Tillverkningsår": "2006",
-        "Max startvikt (kg)": "450,0",
+        "Max startvikt (kg)": "480,0",
         "Luftvärdighetshandling giltig t.o.m.": "2027-05-08",
         "Registreringsdatum": "2009-06-16",
         "owners": [
@@ -178440,7 +178529,7 @@
         "Tillverkningsnummer": "7-9857",
         "Tillverkningsår": "2006",
         "Max startvikt (kg)": "450,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-10-28",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-05",
         "Registreringsdatum": "2006-11-15",
         "owners": [
             {
@@ -180348,7 +180437,7 @@
         "Tillverkningsnummer": "SE 10 S 05",
         "Tillverkningsår": "2010",
         "Max startvikt (kg)": "450,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-04-22",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-04-22",
         "Registreringsdatum": "2010-09-24",
         "owners": [
             {
@@ -182108,7 +182197,7 @@
         "Tillverkningsnummer": "M00842",
         "Tillverkningsår": "2011",
         "Max startvikt (kg)": "450,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-01",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-01",
         "Registreringsdatum": "2017-12-14",
         "owners": [
             {
@@ -182158,7 +182247,7 @@
         "Tillverkningsnummer": "V00087",
         "Tillverkningsår": "2013",
         "Max startvikt (kg)": "450,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-10-12",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-10-12",
         "Registreringsdatum": "2013-05-14",
         "owners": [
             {
@@ -182965,7 +183054,7 @@
         "Tillverkningsnummer": "8559",
         "Tillverkningsår": "2010",
         "Max startvikt (kg)": "450,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-04-22",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-04-22",
         "Registreringsdatum": "2011-01-14",
         "owners": [
             {
@@ -184326,7 +184415,7 @@
         "Tillverkningsnummer": "M02071",
         "Tillverkningsår": "2026",
         "Max startvikt (kg)": "560,0",
-        "Luftvärdighetshandling giltig t.o.m.": null,
+        "Luftvärdighetshandling giltig t.o.m.": "2027-05-12",
         "Registreringsdatum": "2026-10-30",
         "owners": [
             {
@@ -184376,7 +184465,7 @@
         "Tillverkningsnummer": "V00528",
         "Tillverkningsår": "2022",
         "Max startvikt (kg)": "560,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-10-02",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-10-02",
         "Registreringsdatum": "2022-09-08",
         "owners": [
             {
@@ -185610,7 +185699,7 @@
         "Tillverkningsnummer": "1420-672",
         "Tillverkningsår": "1972",
         "Max startvikt (kg)": "750,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-30",
         "Registreringsdatum": "1993-09-27",
         "owners": [
             {
@@ -186231,7 +186320,7 @@
         "Tillverkningsnummer": "1483-191",
         "Tillverkningsår": "1975",
         "Max startvikt (kg)": "615,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-07-31",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-07-31",
         "Registreringsdatum": "1982-03-10",
         "owners": [
             {
@@ -188781,7 +188870,7 @@
         "Tillverkningsnummer": "2286-697",
         "Tillverkningsår": "2018",
         "Max startvikt (kg)": "681,0",
-        "Luftvärdighetshandling giltig t.o.m.": null,
+        "Luftvärdighetshandling giltig t.o.m.": "2027-04-01",
         "Registreringsdatum": "2018-10-03",
         "owners": [
             {
@@ -190246,13 +190335,6 @@
                 "since": null
             },
             {
-                "type": "Registrerad delägare",
-                "id": null,
-                "name": "ANONYMOUS",
-                "address": null,
-                "since": null
-            },
-            {
                 "type": "Registrerad innehavare",
                 "id": null,
                 "name": "ANONYMOUS",
@@ -191230,7 +191312,7 @@
         "Tillverkningsnummer": "21371-836",
         "Tillverkningsår": "1998",
         "Max startvikt (kg)": "748,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-30",
         "Registreringsdatum": "2001-11-15",
         "owners": [
             {
@@ -194283,6 +194365,31 @@
         ]
     },
     {
+        "code": "SE-XXB",
+        "Luftfartygstyp": "LANCAIR-320",
+        "Tillverkningsnummer": "169",
+        "Tillverkningsår": "1995",
+        "Max startvikt (kg)": "765,0",
+        "Luftvärdighetshandling giltig t.o.m.": null,
+        "Registreringsdatum": "2026-11-09",
+        "owners": [
+            {
+                "type": "Registrerad ägare",
+                "id": 753969,
+                "name": "Beloc AB",
+                "address": "Spissavägen 113-20 275 67 VOLLSJÖ Sweden",
+                "since": "2026-11-09"
+            },
+            {
+                "type": "Registrerad innehavare",
+                "id": null,
+                "name": "ANONYMOUS",
+                "address": null,
+                "since": null
+            }
+        ]
+    },
+    {
         "code": "SE-XXC",
         "Luftfartygstyp": "DYN´AERO MCR 4S",
         "Tillverkningsnummer": "81-1299",
@@ -194532,7 +194639,7 @@
         "Tillverkningsnummer": "LAA 347A-15350",
         "Tillverkningsår": "2016",
         "Max startvikt (kg)": "600,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-11-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-30",
         "Registreringsdatum": "2020-07-10",
         "owners": [
             {
@@ -195658,7 +195765,7 @@
         "Tillverkningsnummer": "22301-1403",
         "Tillverkningsår": "1996",
         "Max startvikt (kg)": "750,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-09-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-10-30",
         "Registreringsdatum": "2008-12-05",
         "owners": [
             {
@@ -203692,41 +203799,6 @@
                 "since": null
             },
             {
-                "type": "Registrerad delägare",
-                "id": null,
-                "name": "ANONYMOUS",
-                "address": null,
-                "since": null
-            },
-            {
-                "type": "Registrerad delägare",
-                "id": null,
-                "name": "ANONYMOUS",
-                "address": null,
-                "since": null
-            },
-            {
-                "type": "Registrerad delägare",
-                "id": null,
-                "name": "ANONYMOUS",
-                "address": null,
-                "since": null
-            },
-            {
-                "type": "Registrerad delägare",
-                "id": null,
-                "name": "ANONYMOUS",
-                "address": null,
-                "since": null
-            },
-            {
-                "type": "Registrerad delägare",
-                "id": null,
-                "name": "ANONYMOUS",
-                "address": null,
-                "since": null
-            },
-            {
                 "type": "Registrerad innehavare",
                 "id": null,
                 "name": "ANONYMOUS",
@@ -204929,7 +205001,7 @@
         "Tillverkningsnummer": "573096-828",
         "Tillverkningsår": "2013",
         "Max startvikt (kg)": "450,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-07-24",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-08-23",
         "Registreringsdatum": "2013-12-12",
         "owners": [
             {
@@ -205807,7 +205879,7 @@
         "Tillverkningsnummer": "0002-6240",
         "Tillverkningsår": "2000",
         "Max startvikt (kg)": "450,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2024-06-15",
+        "Luftvärdighetshandling giltig t.o.m.": "2026-07-31",
         "Registreringsdatum": "2002-07-18",
         "owners": [
             {
@@ -205984,7 +206056,7 @@
         "Tillverkningsnummer": "9503-3661",
         "Tillverkningsår": "1995",
         "Max startvikt (kg)": "400,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-08-27",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-08-27",
         "Registreringsdatum": "2004-09-27",
         "owners": [
             {
@@ -206009,7 +206081,7 @@
         "Tillverkningsnummer": "458-1064",
         "Tillverkningsår": "2003",
         "Max startvikt (kg)": "450,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2012-05-31",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-11-11",
         "Registreringsdatum": "2008-06-18",
         "owners": [
             {

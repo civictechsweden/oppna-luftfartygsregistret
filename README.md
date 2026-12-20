@@ -4,7 +4,7 @@ This python script can automatically fetch all or a predefined list of aircrafts
 
 It exports the result as JSON or CSV. In JSON, there is a bigger file (`register.json` with all owner data, including those (unnammed) who are anonymous) and a "light" one (`register_light.json` with only non-anonymous owners). In CSV (`register.csv`), only the non-anonymous owners are kept and the aircrafts with several of them are represented on several lines.
 
-On this repository, you can download the data directly. It is updated monthly by Github Actions on the 1st of every month at 1AM CET.
+You can download the data directly from this repository. GitHub Actions runs the update on the first day of each month at 01:00 UTC.
 
 The register is updated continuously by Transportstyrelsen. The data made available by this hobby project might be outdated, or inaccurate.
 
@@ -20,17 +20,17 @@ Therefore, introducing Öppna luftfartygsregistret.
 
 ## Installation
 
-- Install Python 3 on your machine if you don't already have it.
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run the following command in the repository. uv installs Python 3.15 if needed and creates a virtual environment with the locked dependencies.
 
-- Install the dependencies
-
-```python
-pip install -r requirements.txt
+```sh
+uv sync --locked
 ```
 
 ## Usage
 
-- Import ***luftfartygsregistret*** and use one of its functions
+Run `uv run run.py` to refresh all three register files.
+
+For individual queries, start `uv run python` and import `luftfartygsregistret`.
 
 ```python
 import luftfartygsregistret as lfr

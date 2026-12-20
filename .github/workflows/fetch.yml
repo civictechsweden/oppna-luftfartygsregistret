@@ -2,24 +2,23 @@ name: Fetch the register
 on:
   workflow_dispatch:
   schedule:
-    - cron:  '0 1 1 * *' # 1AM every 1st of the month
+    - cron: '0 1 1 * *'
+permissions:
+  contents: write
 jobs:
   scrape:
     name: Fetch the register
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-          cache: 'pip'
-      - run: pip install -r requirements.txt
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Fetch the data
-        run: python run.py
+        run: uv run --locked --no-dev run.py
       - name: Commit and push
         run: |
           git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git config --global user.name 'github-actions[bot]'
-          git add .
-          git commit -m 'Update the data' || echo "Nothing to commit"
+          git add register.json register_light.json register.csv
+          git diff --cached --quiet && exit 0
+          git commit -m 'Update the data'
           git push

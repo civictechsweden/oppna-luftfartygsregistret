@@ -1,0 +1,13 @@
+[project]
+name = "luftfartygsregistret"
+version = "0.1.0"
+description = "Fetch and export Sweden's aircraft register from Transportstyrelsen"
+readme = "README.md"
+license = "AGPL-3.0-only"
+requires-python = ">=3.15"
+dependencies = [
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+    "requests-futures>=1.1.0",
+    "selectolax>=1.0.2",
+]

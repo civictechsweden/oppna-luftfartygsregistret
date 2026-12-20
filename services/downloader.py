@@ -1,5 +1,4 @@
 from concurrent.futures import as_completed
-from string import ascii_lowercase
 
 from requests_futures.sessions import FuturesSession
 
@@ -40,8 +39,10 @@ class Downloader:
         return [future.result().content for future in futures]
 
     def fetch_aircraft_list(self):
-        print("Fetching all aircrafts")
-        return self._fetch_many([*range(10), *ascii_lowercase])
+        # The registration search accepts the national prefix on its own.
+        response = self.fetch_aircraft_list_with_code("SE-").result()
+        response.raise_for_status()
+        return [response.content]
 
     def fetch_aircrafts_with_details(self, codes):
         return self._fetch_many(codes)

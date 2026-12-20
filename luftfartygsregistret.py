@@ -12,7 +12,10 @@ def get_aircraft_list(code=None, downloader=None):
             downloader.fetch_aircraft_list_with_code(code).result().content
         )
 
-    return Parser.parse_aircraft_lists(downloader.fetch_aircraft_list())
+    aircrafts = Parser.parse_aircraft_lists(downloader.fetch_aircraft_list())
+    if not aircrafts:
+        raise ValueError("The full aircraft register search returned no results")
+    return aircrafts
 
 
 def get_aircraft(code=None, downloader=None):

@@ -1,3 +1,5 @@
+import pytest
+
 from services.parser import Parser
 
 
@@ -137,3 +139,35 @@ def test_aircraft_details():
             },
         ],
     }
+
+
+def test_server_error_stops_incomplete_list_export():
+    with pytest.raises(ValueError, match="Register server error"):
+        Parser.parse_aircraft_lists([LIST, b"<h1>Runtime Error</h1>"])
+
+
+def test_shared_owners_and_holder_in_separate_section():
+    response = """
+    <h2><strong>SE-XYZ</strong></h2>
+    <div class="row ts-row-align">
+      <div class="col-sm-12 col-xs-12"><div>
+        <label>Registrerad ägare</label>
+        <a ownerid="30"><strong>A</strong></a><br>Från och med 2020-01-01
+        <label>Registrerad delägare</label>
+        <a ownerid="10"><strong>B</strong></a><br>Lund<br>Från och med 2021-02-02
+      </div></div>
+      <div class="col-sm-12 col-xs-12"><div>
+        <label>Registrerad innehavare</label>
+        <a ownerid="20"><strong>C</strong></a><br>Umeå<br>Från och med 2022-03-03
+      </div></div>
+    </div>
+    """.encode()
+    details = Parser.parse_aircraft_details(response)
+    assert details is not None
+    assert [
+        (o["type"], o["id"], o["name"], o["address"]) for o in details["owners"]
+    ] == [
+        ("Registrerad delägare", 10, "B", "Lund"),
+        ("Registrerad innehavare", 20, "C", "Umeå"),
+        ("Registrerad ägare", 30, "A", ""),
+    ]

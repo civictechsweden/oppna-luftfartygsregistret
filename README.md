@@ -40,13 +40,24 @@ aircraft_list = lfr.get_aircraft_list()
 
 # Getting a list of all planes with 'R' in their
 # registration code(registreringsbeteckning) in the register
-aircraft_list_rh = lfr.get_aircraft_list('R')
+aircraft_list_rh = lfr.get_aircraft_list("R")
 
 # Getting details of a plane, here SE-RHJ, the private jet of billionnaire Göran Berglund
-aircraft_details = lfr.get_aircraft('RHJ')
+aircraft_details = lfr.get_aircraft("RHJ")
 
 # Getting a list with the details of all planes in the register
 all_aircrafts_with_details = lfr.get_aircrafts_with_details()
+```
+
+## Development
+
+Run the same checks as CI locally. The tests use sample HTML and run offline.
+
+```sh
+uv run --locked ruff check
+uv run --locked ruff format --check
+uv run --locked ty check
+uv run --locked pytest
 ```
 
 ## Might be of interest

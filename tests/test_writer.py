@@ -37,3 +37,11 @@ def test_csv_has_one_row_per_owner_and_keeps_aircraft_without_owners(tmp_path):
     assert anonymous["code"] == "SE-DEF"
     assert anonymous["owners_amount"] == "1"
     assert anonymous["Land"] == anonymous["owner.id"] == anonymous["owner.name"] == ""
+    assert register[1]["owners"] == []
+
+
+def test_csv_without_blank_ids_keeps_integers(tmp_path):
+    path = tmp_path / "register.csv"
+    Writer.write_csv([{"code": "SE-ABC", "owners": [{"id": 42}]}], path)
+    with path.open(encoding="utf-8", newline="") as file:
+        assert next(csv.DictReader(file))["owner.id"] == "42"

@@ -1,52 +1,46 @@
-import pandas as pd
+import csv
 import json
 
+AIRCRAFT_COLUMNS = (
+    "code",
+    "Avregistrerad",
+    "Orsak",
+    "Land",
+    "Luftfartygstyp",
+    "Tillverkningsnummer",
+    "Tillverkningsår",
+    "Max startvikt (kg)",
+    "Luftvärdighetshandling giltig t.o.m.",
+    "Registreringsdatum",
+    "owners_amount",
+)
+OWNER_COLUMNS = ("type", "id", "name", "address", "since")
 
-class Writer(object):
+
+class Writer:
     @staticmethod
-    def write_json(dict, filename):
-        with open(filename, "w") as fp:
-            json_string = json.dumps(dict, ensure_ascii=False, indent=4).encode("utf-8")
-            fp.write(json_string.decode())
+    def write_json(data, filename):
+        with open(filename, "w", encoding="utf-8") as file:
+            json.dump(data, file, ensure_ascii=False, indent=4)
 
+    @staticmethod
     def write_csv(register, filename):
-        aircraft_columns = [
-            "code",
-            "Avregistrerad",
-            "Orsak",
-            "Land",
-            "Luftfartygstyp",
-            "Tillverkningsnummer",
-            "Tillverkningsår",
-            "Max startvikt (kg)",
-            "Luftvärdighetshandling giltig t.o.m.",
-            "Registreringsdatum",
-            "owners_amount",
-        ]
-
-        owner_columns = [
-            f"owner.{column}" for column in ["type", "id", "name", "address", "since"]
-        ]
-
-        for aircraft in register:
-            if aircraft["owners"] == []:
-                aircraft["owners"].append(
-                    {"type": "", "id": None, "name": "", "address": "", "since": ""}
-                )
-
-        df = pd.json_normalize(
-            register,
-            record_path=["owners"],
-            record_prefix="owner.",
-            meta=aircraft_columns,
-            errors="ignore",
+        # The published CSV uses decimal IDs when the column contains blanks.
+        has_blank_ids = any(
+            owner.get("id") is None
+            for aircraft in register
+            for owner in aircraft["owners"] or [{}]
         )
-
-        if df.empty:
-            df = pd.json_normalize(register)
-            df = df[aircraft_columns]
-            df[owner_columns] = ""
-        else:
-            df = df[aircraft_columns + owner_columns]
-
-        df.to_csv(filename, index=False)
+        with open(filename, "w", encoding="utf-8", newline="") as file:
+            writer = csv.writer(file, lineterminator="\n")
+            writer.writerow(
+                [*AIRCRAFT_COLUMNS, *(f"owner.{key}" for key in OWNER_COLUMNS)]
+            )
+            for aircraft in register:
+                fields = [aircraft.get(key) for key in AIRCRAFT_COLUMNS]
+                for owner in aircraft["owners"] or [{}]:
+                    if has_blank_ids and owner.get("id") is not None:
+                        owner = owner | {"id": f"{owner['id']}.0"}
+                    writer.writerow(
+                        [*fields, *(owner.get(key) for key in OWNER_COLUMNS)]
+                    )

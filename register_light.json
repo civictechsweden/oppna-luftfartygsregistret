@@ -2111,7 +2111,7 @@
         "Tillverkningsnummer": "12517-1155",
         "Tillverkningsår": "1944",
         "Max startvikt (kg)": "555,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-31",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-31",
         "Registreringsdatum": "1946-12-16",
         "owners_amount": 1,
         "owners": []
@@ -2188,7 +2188,15 @@
         "Luftvärdighetshandling giltig t.o.m.": "2019-05-31",
         "Registreringsdatum": "1946-12-11",
         "owners_amount": 1,
-        "owners": []
+        "owners": [
+            {
+                "type": "Registrerad ägare",
+                "id": 502631,
+                "name": "Göteborgs Veteranflygsällskap",
+                "address": "Sweden",
+                "since": "2026-12-29"
+            }
+        ]
     },
     {
         "code": "SE-AUH",
@@ -29429,7 +29437,7 @@
         "Tillverkningsnummer": "182-59572",
         "Tillverkningsår": "1969",
         "Max startvikt (kg)": "1270,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-30",
         "Registreringsdatum": "1970-03-16",
         "owners_amount": 1,
         "owners": [
@@ -34823,6 +34831,8 @@
     },
     {
         "code": "SE-GBF",
+        "Avregistrerad": "2026-12-23",
+        "Orsak": "Total write-off",
         "Luftfartygstyp": "EAA-PA25 Pawnee",
         "Tillverkningsnummer": "25-7305529-1248",
         "Tillverkningsår": "1973",
@@ -34832,7 +34842,7 @@
         "owners_amount": 1,
         "owners": [
             {
-                "type": "Registrerad ägare",
+                "type": "Senast registrerad ägare",
                 "id": 502564,
                 "name": "Segelflygklubben i Karlstad",
                 "address": "Sweden",
@@ -35156,10 +35166,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 503117,
-                "name": "Svenska Segelflygförbundet",
-                "address": "Box 750 521 22 FALKÖPING Sweden",
-                "since": "1993-12-21"
+                "id": 502564,
+                "name": "Segelflygklubben i Karlstad",
+                "address": "Sweden",
+                "since": "2026-12-23"
             }
         ]
     },
@@ -66157,7 +66167,7 @@
         "Tillverkningsnummer": "21013",
         "Tillverkningsår": "2020",
         "Max startvikt (kg)": "3800,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2025-12-22",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-21",
         "Registreringsdatum": "2020-12-23",
         "owners_amount": 1,
         "owners": [
@@ -68061,6 +68071,9 @@
     },
     {
         "code": "SE-JXV",
+        "Avregistrerad": "2026-12-28",
+        "Orsak": "Exported",
+        "Land": "Spain",
         "Luftfartygstyp": "CABRI-G2",
         "Tillverkningsnummer": "1330",
         "Tillverkningsår": "2023",
@@ -68070,7 +68083,7 @@
         "owners_amount": 1,
         "owners": [
             {
-                "type": "Registrerad ägare",
+                "type": "Senast registrerad ägare",
                 "id": 683013,
                 "name": "AB Hindås Villastad",
                 "address": "Näs 1 563 94 Visingsö Sweden",
@@ -68735,7 +68748,7 @@
         "Tillverkningsnummer": "8356",
         "Tillverkningsår": "2017",
         "Max startvikt (kg)": "2250,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2027-01-15",
+        "Luftvärdighetshandling giltig t.o.m.": "2028-01-15",
         "Registreringsdatum": "2024-01-25",
         "owners_amount": 1,
         "owners": [
@@ -80146,7 +80159,7 @@
         "Tillverkningsnummer": "0828",
         "Tillverkningsår": "1972",
         "Max startvikt (kg)": "1045,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-09-26",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-10-12",
         "Registreringsdatum": "1998-08-05",
         "owners_amount": 1,
         "owners": [
@@ -81892,10 +81905,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 500111,
-                "name": "Bromma Air Maintenance AB",
-                "address": "Hangar 4, Bromma Airport 168 67 Bromma Sweden",
-                "since": "2001-11-22"
+                "id": 755139,
+                "name": "BAM Flight Inspection Sweden AB",
+                "address": "Bromma Flygplats Hangar 4 168 67 Bromma Sweden",
+                "since": "2026-12-30"
             }
         ]
     },
@@ -99166,10 +99179,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 616308,
-                "name": "Wilmington Trust SP Services (Dublin) Limited",
-                "address": "Fourth Floor, 3 George´s Dock International Financial Services Centre IE-D01X5X0 DUBLIN 1 Ireland",
-                "since": "2021-06-03"
+                "id": 747786,
+                "name": "ACS Aero 4 Alpha US, LLC",
+                "address": "United States of America",
+                "since": "2026-12-21"
             }
         ]
     },
@@ -101579,6 +101592,25 @@
         "Registreringsdatum": "2016-01-07",
         "owners_amount": 1,
         "owners": []
+    },
+    {
+        "code": "SE-SKK",
+        "Luftfartygstyp": "SCHEIBE-SF25C",
+        "Tillverkningsnummer": "44196",
+        "Tillverkningsår": "1977",
+        "Max startvikt (kg)": "610,0",
+        "Luftvärdighetshandling giltig t.o.m.": null,
+        "Registreringsdatum": "2026-12-21",
+        "owners_amount": 1,
+        "owners": [
+            {
+                "type": "Registrerad ägare",
+                "id": 502535,
+                "name": "Motala Flygklubb",
+                "address": "Skärstad Nedre Bostället 425 591 94 MOTALA Sweden",
+                "since": "2026-12-21"
+            }
+        ]
     },
     {
         "code": "SE-SKO",
@@ -105355,7 +105387,7 @@
         "Max startvikt (kg)": "465,0",
         "Luftvärdighetshandling giltig t.o.m.": "2015-07-25",
         "Registreringsdatum": "1970-06-18",
-        "owners_amount": 2,
+        "owners_amount": 1,
         "owners": []
     },
     {
@@ -108448,8 +108480,16 @@
         "Max startvikt (kg)": "472,0",
         "Luftvärdighetshandling giltig t.o.m.": "2027-03-27",
         "Registreringsdatum": "1979-04-12",
-        "owners_amount": 1,
-        "owners": []
+        "owners_amount": 3,
+        "owners": [
+            {
+                "type": "Registrerad delägare",
+                "id": 756456,
+                "name": "Stefan Qvist dödsbo",
+                "address": "Mastens Väg 39 305 64 Gullbrandstorp Sweden",
+                "since": "2026-12-29"
+            }
+        ]
     },
     {
         "code": "SE-TTM",
@@ -108731,10 +108771,10 @@
         "owners": [
             {
                 "type": "Registrerad ägare",
-                "id": 502477,
-                "name": "Eskilstuna Flygklubb",
-                "address": "Ekeby Flygfält 632 23 ESKILSTUNA Sweden",
-                "since": "2007-04-20"
+                "id": 755991,
+                "name": "Flygklubben SunDowner",
+                "address": "Sweden",
+                "since": "2026-12-22"
             }
         ]
     },
@@ -121848,7 +121888,15 @@
         "Luftvärdighetshandling giltig t.o.m.": "2015-05-30",
         "Registreringsdatum": "2008-01-31",
         "owners_amount": 1,
-        "owners": []
+        "owners": [
+            {
+                "type": "Registrerad ägare",
+                "id": 505133,
+                "name": "Skånska Gyrokopterklubben",
+                "address": "Snogeholmsvägen 1241-53 275 93 SJÖBO Sweden",
+                "since": "2026-12-23"
+            }
+        ]
     },
     {
         "code": "SE-VJI",
@@ -123084,7 +123132,7 @@
         "Tillverkningsnummer": "CAL09673T",
         "Tillverkningsår": "2009",
         "Max startvikt (kg)": "450,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2019-07-02",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-09",
         "Registreringsdatum": "2010-09-08",
         "owners_amount": 1,
         "owners": []
@@ -129471,7 +129519,7 @@
         "Tillverkningsnummer": "140138-1534",
         "Tillverkningsår": "2019",
         "Max startvikt (kg)": "930,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-06-30",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-09-26",
         "Registreringsdatum": "2019-07-03",
         "owners_amount": 1,
         "owners": []
@@ -139734,7 +139782,7 @@
         "Tillverkningsnummer": "12404",
         "Tillverkningsår": "2020",
         "Max startvikt (kg)": "816,0",
-        "Luftvärdighetshandling giltig t.o.m.": "2026-12-22",
+        "Luftvärdighetshandling giltig t.o.m.": "2027-12-22",
         "Registreringsdatum": "2020-10-21",
         "owners_amount": 1,
         "owners": [
